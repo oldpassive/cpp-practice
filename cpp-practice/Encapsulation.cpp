@@ -74,6 +74,7 @@ void isInsideCircle(Circle& c, Point& p) {
 	}
 }
 
+/*
 int main() {
 
 	// 实例化对象
@@ -101,3 +102,4 @@ int main() {
 	system("pause");
 	return 0;
 }
+*/
