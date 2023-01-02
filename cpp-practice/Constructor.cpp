@@ -13,13 +13,23 @@ public:
 	// 可以有参数可以发生重载
 
 	// 无参构造/默认构造函数
+	// 普通构造
 	Constructor() {
-		cout << "Constructor without parameter" << endl;
+		attr = 0;
+		cout << "Call constructor without parameter" << endl;
 	}
 
 	// 有参构造
+	// 普通构造
 	Constructor(int i) {
-		cout << "Constructor with parameter" << endl;
+		attr = i;
+		cout << "Call constructor with parameter" << endl;
+	}
+
+	// 拷贝构造
+	Constructor(const Constructor& c) {
+		attr = c.attr;
+		cout << "Call copy constructor" << endl;
 	}
 
 	// 析构函数：用于在对象销毁前系统自动调用执行清理工作
@@ -31,10 +41,48 @@ public:
 	~Constructor() {
 		cout << "Destructor" << endl;
 	}
+
+	int attr;
 };
 
 void test() {
-	Constructor constructor;
+	// 构造函数调用
+
+	// 括号法
+
+	// 默认构造函数调用 
+	// 编译器会认为 Constructor constructor() 是函数声明而非对象创建
+	Constructor constructor0;
+	// 有参构造函数调用
+	Constructor constructor1(10);
+	// 拷贝构造函数调用
+	Constructor constructor2(constructor1);
+	cout << "constructor1.attr = " << constructor1.attr << endl;
+	cout << "constructor2.attr = " << constructor2.attr << endl;
+
+	// 显示法
+
+	// 默认构造函数调用
+	Constructor constructor3;
+	// 有参构造函数调用
+	Constructor constructor4 = Constructor(10);
+	// 拷贝构造函数调用
+	Constructor constructor5 = Constructor(constructor4);
+
+	// 匿名对象：执行结束后立即被系统回收
+	Constructor(10);
+	cout << "After anonymous object recycled..." << endl;
+	// 不能用拷贝构造函数初始化匿名对象
+	// 编译器认为 Constructor(constructor4) 等价于对象声明 Constructor constructor4 
+	// Constructor(constructor4);
+
+
+	// 隐式转换法
+
+	// 有参构造函数调用
+	Constructor constructor6 = 10;
+	// 拷贝构造函数调用
+	Constructor constructor7 = constructor6;
 }
 
 int main() {
