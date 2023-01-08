@@ -129,6 +129,7 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="Constructor.cpp" />
+    <ClCompile Include="Copy.cpp" />
     <ClCompile Include="Encapsulation.cpp" />
     <ClCompile Include="Encap_Circle.cpp" />
     <ClCompile Include="Encap_Point.cpp" />
