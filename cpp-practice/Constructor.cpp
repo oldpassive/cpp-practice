@@ -88,12 +88,37 @@ void test() {
 	Constructor constructor7 = constructor6;
 }
 
-/*
+// 拷贝函数调用场景
+// 使用已创建的对象初始化对象
+void test01() {
+	Constructor constructor1(20);
+	Constructor constructor2(constructor1);
+}
+
+// 值传递方式给函数参数传值
+void test02(Constructor constructor) {
+
+}
+
+// 值方式返回局部对象
+Constructor test03() {
+	Constructor constructor;
+	cout << (int*)&constructor << endl;
+	return constructor;
+}
+
 int main() {
 
-	test();
+	// test();
+
+	test01();
 
 	Constructor constructor;
+
+	test02(constructor);
+
+	Constructor constructor1 = test03();
+	cout << (int*)&constructor1 << endl;
 
 	system("pause");
 	return 0;
