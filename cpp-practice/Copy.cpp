@@ -49,8 +49,10 @@ void shallowCopy() {
 	cout << "c2.attribute = " << c2.attr << " c2.pointer = " << *c2.pointer << endl;
 }
 
+/*
 int main() {
 	shallowCopy();
 	system("pause");
 	return 0;
 }
+*/

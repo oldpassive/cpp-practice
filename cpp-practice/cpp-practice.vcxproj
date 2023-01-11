@@ -135,6 +135,7 @@
     <ClCompile Include="Encap_Point.cpp" />
     <ClCompile Include="Function.cpp" />
     <ClCompile Include="Heap.cpp" />
+    <ClCompile Include="Initializer_List.cpp" />
     <ClCompile Include="Pointer.cpp" />
     <ClCompile Include="Global.cpp" />
     <ClCompile Include="Quote.cpp" />
