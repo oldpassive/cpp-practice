@@ -8,7 +8,7 @@ int* func() {
 	return p;
 }
 
-void test1() {
+void heapTest() {
 	// 在堆区创建10个整型数据的数组
 	int* arr = new int[10];
 	for (int i = 0; i < 10; i++) {
@@ -27,6 +27,6 @@ int main() {
 	cout << *p << endl;
 	// delete p;
 	// cout << *p << endl;
-	test1();
+	heapTest();
 }
 */

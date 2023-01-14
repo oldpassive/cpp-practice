@@ -38,6 +38,7 @@ public:
 	ObjectMember obj_member;
 };
 
+/*
 int main() {
 
 	InitializerList list(10, 20, 30, 40);
@@ -48,3 +49,4 @@ int main() {
 	system("pause");
 	return 0;
 }
+*/

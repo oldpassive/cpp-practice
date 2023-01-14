@@ -140,6 +140,7 @@
     <ClCompile Include="Global.cpp" />
     <ClCompile Include="Quote.cpp" />
     <ClCompile Include="Stack.cpp" />
+    <ClCompile Include="Static_Member.cpp" />
     <ClCompile Include="Struct.cpp" />
   </ItemGroup>
   <ItemGroup>
