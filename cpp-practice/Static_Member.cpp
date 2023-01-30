@@ -48,6 +48,7 @@ void staticMemberTest() {
 	StaticMember::publicStaticFunc();
 }
 
+/*
 int main() {
 
 	staticMemberTest();
@@ -55,3 +56,4 @@ int main() {
 	system("pause");
 	return 0;
 }
+*/
