@@ -16,6 +16,8 @@ public:
 	// 静态成员变量不属于类对象
 	static int b;
 
+	mutable int c;
+
 	// 非静态成员函数不属于类对象
 	void func() {}
 
@@ -40,6 +42,27 @@ public:
 	ClassWithMembers addAVal(int n) {
 		this->a += n;
 		return *this;
+	}
+
+	void print() {
+		cout << "Call print()" << endl;
+	}
+
+	void printMember() {
+		if (this == NULL) {
+			return;
+		}
+		cout << "Member: " << this->a << endl;
+	}
+
+	// 常函数：成员函数后加const
+	// 常函数内不可以修改成员属性，除非成员函数声明时加关键字mutable
+	void constFunc() const
+	{
+		// this指针的本质是指针常量，指针的指向是不可以修改的，指针指向的值是可以修改的
+		// this->a = 100;
+		// this = NULL;
+		this->c = 100;
 	}
 };
 int ClassWithMembers::b = 0;
@@ -70,6 +93,20 @@ int main() {
 	cm2.addA(1).addA(1);
 	cm2.addAVal(1).addAVal(1);
 	cout << "cm2.a = " << cm2.a << endl;
+
+	// 空指针访问成员函数
+	ClassWithMembers* cwm = NULL;
+	cwm->print();
+	cwm->printMember();
+
+	// 常对象：声明对象前加const
+	// 常对象只能调用常函数
+	const ClassWithMembers ccwm;
+	// ccwm.a = 100;
+	// 常对象可以修改mutable修饰的成员变量
+	ccwm.b = 100;
+	ccwm.constFunc();
+	// ccwm.print();
 
 	system("pause");
 
