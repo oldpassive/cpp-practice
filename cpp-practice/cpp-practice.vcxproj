@@ -133,6 +133,7 @@
     <ClCompile Include="Encapsulation.cpp" />
     <ClCompile Include="Encap_Circle.cpp" />
     <ClCompile Include="Encap_Point.cpp" />
+    <ClCompile Include="Friend.cpp" />
     <ClCompile Include="Function.cpp" />
     <ClCompile Include="Heap.cpp" />
     <ClCompile Include="Initializer_List.cpp" />

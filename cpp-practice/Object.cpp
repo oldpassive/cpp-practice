@@ -67,6 +67,7 @@ public:
 };
 int ClassWithMembers::b = 0;
 
+/*
 int main() {
 
 	EmptyClass ec;
@@ -112,3 +113,4 @@ int main() {
 
 	return 0;
 }
+*/
