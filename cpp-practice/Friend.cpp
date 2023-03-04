@@ -88,6 +88,7 @@ void friendGlobalFunc(Apartment* apartment)
 	cout << "Friend global function visits " << apartment->bedroom << endl;
 }
 
+/*
 int main()
 {
 	Apartment apartment;
@@ -103,3 +104,4 @@ int main()
 	system("pause");
 	return 0;
 }
+*/

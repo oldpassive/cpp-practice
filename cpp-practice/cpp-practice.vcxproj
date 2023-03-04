@@ -138,6 +138,7 @@
     <ClCompile Include="Heap.cpp" />
     <ClCompile Include="Initializer_List.cpp" />
     <ClCompile Include="Object.cpp" />
+    <ClCompile Include="Overload_Operator.cpp" />
     <ClCompile Include="Pointer.cpp" />
     <ClCompile Include="Global.cpp" />
     <ClCompile Include="Quote.cpp" />

@@ -63,6 +63,9 @@
     <ClCompile Include="Friend.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="Overload_Operator.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Encap_Point.h">
