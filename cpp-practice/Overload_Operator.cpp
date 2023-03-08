@@ -1,5 +1,6 @@
 #include<iostream>
 using namespace std;
+#include<string>
 
 /*
 	C++编译器会为一个类添加4个函数：
@@ -72,6 +73,32 @@ public:
 		return *this;
 	}
 
+	// 重载关系运算符
+	bool operator==(NumColl& nc) {
+		if (this->a == nc.a && this->b == nc.b && this->c == nc.c && this->num == nc.num) {
+			return true;
+		}
+		return false;
+	}
+
+	bool operator!=(NumColl& nc) {
+		if (this->a == nc.a && this->b == nc.b && this->c == nc.c && this->num == nc.num) {
+			return false;
+		}
+		return true;
+	}
+
+	// 仿函数：重载函数调用运算符
+	void operator()(string s)
+	{
+		cout << s << endl;
+	}
+
+	int operator()(int m, int n)
+	{
+		return m + n;
+	}
+
 private:
 	int num;
 };
@@ -85,18 +112,18 @@ NumColl operator+(NumColl& nc1, NumColl& nc2)
 	return temp;
 }
 
-// 全局函数重载左移运算符
-ostream& operator<<(ostream& cout, NumColl& nc) {
-	cout << "a = " << nc.a << " b = " << nc.b;
-	return cout;
-}
-
 NumColl operator+(NumColl& nc1, int num2)
 {
 	NumColl temp;
 	temp.a = nc1.a + num2;
 	temp.b = nc1.b + num2;
 	return temp;
+}
+
+// 全局函数重载左移运算符
+ostream& operator<<(ostream& cout, NumColl& nc) {
+	cout << "a = " << nc.a << " b = " << nc.b;
+	return cout;
 }
 
 int main()
@@ -138,6 +165,14 @@ int main()
 	cout << "a = " << a << endl;
 	cout << "b = " << b << endl;
 	cout << "c = " << c << endl;
+
+	cout << (nc5 == nc6) << endl;
+	cout << (nc5 != nc6) << endl;
+
+	nc5("Hello World");
+	cout << nc5(10, 10) << endl;
+	// 匿名函数对象
+	cout << NumColl()(100, 100) << endl;
 
 	system("pause");
 	return 0;
