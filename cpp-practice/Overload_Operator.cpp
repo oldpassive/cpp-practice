@@ -126,6 +126,7 @@ ostream& operator<<(ostream& cout, NumColl& nc) {
 	return cout;
 }
 
+/*
 int main()
 {
 	NumColl nc1;
@@ -177,3 +178,4 @@ int main()
 	system("pause");
 	return 0;
 }
+*/

@@ -136,11 +136,13 @@
     <ClCompile Include="Friend.cpp" />
     <ClCompile Include="Function.cpp" />
     <ClCompile Include="Heap.cpp" />
+    <ClCompile Include="Inheritance.cpp" />
     <ClCompile Include="Initializer_List.cpp" />
     <ClCompile Include="Object.cpp" />
     <ClCompile Include="Overload_Operator.cpp" />
     <ClCompile Include="Pointer.cpp" />
     <ClCompile Include="Global.cpp" />
+    <ClCompile Include="Polymorphism.cpp" />
     <ClCompile Include="Quote.cpp" />
     <ClCompile Include="Stack.cpp" />
     <ClCompile Include="Static_Member.cpp" />
