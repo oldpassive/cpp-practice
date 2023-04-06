@@ -131,6 +131,7 @@ void personSay(Person& person)
 	person.say();
 }
 
+/*
 int main() {
 
 	// ¶¯Ì¬¶àÌ¬
@@ -153,3 +154,4 @@ int main() {
 	system("pause");
 	return 0;
 }
+*/
