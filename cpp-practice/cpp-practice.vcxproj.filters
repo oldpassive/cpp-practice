@@ -72,7 +72,10 @@
     <ClCompile Include="Polymorphism.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="FileOperation.cpp">
+    <ClCompile Include="File_Operation.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Template_Function.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>

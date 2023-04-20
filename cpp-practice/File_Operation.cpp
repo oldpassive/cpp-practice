@@ -84,6 +84,7 @@ void binaryReadFromFile()
 	ifs.close();
 }
 
+/*
 int main()
 {
 	// writeToFile();
@@ -95,3 +96,4 @@ int main()
 	system("pause");
 	return 0;
 }
+*/
