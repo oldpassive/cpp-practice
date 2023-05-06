@@ -1,5 +1,6 @@
 #include<iostream>
 using namespace std;
+#include<string>
 
 template <typename T>
 void templateSwap(T& a, T& b)
@@ -14,6 +15,94 @@ void templateFunc()
 {
 	cout << "Call template function." << endl;
 }
+
+int intAdd(int a, int b)
+{
+	return a + b;
+}
+
+template<class T>
+T templateAdd(T a, T b)
+{
+	return a + b;
+}
+
+void printFunc(int a, int b)
+{
+	cout << "Call print function." << endl;
+}
+
+template<class T>
+void printFunc(T a, T b)
+{
+	cout << "Call print template." << endl;
+}
+
+template<class T>
+void printFunc(T a, T b, T c)
+{
+	cout << "Call print overload template." << endl;
+}
+
+template<class T>
+bool templateCompare(T& a, T& b)
+{
+	if (a == b)
+	{
+		return true;
+	}
+	else
+	{
+		return false;
+	}
+}
+
+class Person
+{
+public:
+
+	Person(string name, int age)
+	{
+		this->name = name;
+		this->age = age;
+	}
+
+	string name;
+	int age;
+};
+
+// 具体化实现会优先调用
+template<> bool templateCompare(Person& p1, Person& p2)
+{
+	if (p1.name == p2.name && p1.age == p2.age)
+	{
+		return true;
+	}
+	else
+	{
+		return false;
+	}
+}
+
+// 类模板
+template<class NameType, class AgeType = int>
+class TemplatePerson
+{
+public:
+	TemplatePerson(NameType name, AgeType age)
+	{
+		this->name = name;
+		this->age = age;
+	}
+
+	void printInfo()
+	{
+		cout << "Name: " << this->name << " Age: " << this->age << endl;
+	}
+
+	NameType name;
+	AgeType age;
+};
 
 int main()
 {
@@ -30,6 +119,54 @@ int main()
 	cout << "a = " << a << endl;
 	cout << "b = " << b << endl;
 	templateFunc<int>();
+
+	// 隐式类型转换
+	char c = 'c';
+	cout << intAdd(a, c) << endl;
+	cout << templateAdd<int>(a, c) << endl;
+
+	// 同名普通函数和函数模板的调用规则
+	// 1. 优先调用普通函数，即使普通函数没有实现也会调用普通函数
+	printFunc(a, b);
+	// 2. 可以通过空模板参数列表强制调用函数模板
+	printFunc<>(a, b);
+	// 3. 函数模板可以发生函数重载
+	printFunc(a, b, 100);
+	// 4. 当函数模板可以产生更好的匹配时优先调用函数模板
+	char d = 'd';
+	printFunc(c, d);
+
+	bool ret = templateCompare(a, b);
+	if (ret)
+	{
+		cout << "a == b" << endl;
+	}
+	else
+	{
+		cout << "a != b" << endl;
+	}
+
+	Person p1("Tom", 3);
+	Person p2("Tom", 3);
+
+	bool ret1 = templateCompare(p1, p2);
+	if (ret1)
+	{
+		cout << "p1 == p2" << endl;
+	}
+	else
+	{
+		cout << "p1 != p2" << endl;
+	}
+
+	// 类模板与函数模板的区别
+	// 1. 类模板没有自动类型推导的使用方式
+	TemplatePerson<string, int> tp("Jerry", 3);
+	tp.printInfo();
+
+	// 2. 类模板在参数列表中可以有默认参数
+	TemplatePerson<string> tp2("Miller", 29);
+	tp2.printInfo();
 
 	system("pause");
 	return 0;
