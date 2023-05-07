@@ -104,6 +104,45 @@ public:
 	AgeType age;
 };
 
+class ClassOne
+{
+public:
+
+	void printClassOne()
+	{
+		cout << "Class one print..." << endl;
+	}
+};
+
+class ClassTwo
+{
+public:
+
+	void printClassTwo()
+	{
+		cout << "Class two print..." << endl;
+	}
+};
+
+template<class T>
+class TemplateClass
+{
+public:
+
+	T obj;
+
+	// 类模板中的成员函数
+	void funcOne()
+	{
+		obj.printClassOne();
+	}
+
+	void funcTwo()
+	{
+		obj.printClassTwo();
+	}
+};
+
 int main()
 {
 	int a = 10;
@@ -167,6 +206,11 @@ int main()
 	// 2. 类模板在参数列表中可以有默认参数
 	TemplatePerson<string> tp2("Miller", 29);
 	tp2.printInfo();
+
+	// 类模板中成员函数在调用时才创建
+	TemplateClass<ClassOne> tc;
+	tc.funcOne();
+	// tc.funcTwo();
 
 	system("pause");
 	return 0;
