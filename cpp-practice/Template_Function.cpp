@@ -143,6 +143,26 @@ public:
 	}
 };
 
+void printTemplatePersonOne(TemplatePerson<string, int>& p)
+{
+	p.printInfo();
+}
+
+template<class T1, class T2>
+void printTemplatePersonTwo(TemplatePerson<T1, T2>& p)
+{
+	p.printInfo();
+	cout << "T1 type: " << typeid(T1).name() << endl;
+	cout << "T2 type: " << typeid(T2).name() << endl;
+}
+
+template<class T>
+void pringTemplatePersonThree(T& p)
+{
+	p.printInfo();
+	cout << "T type: " << typeid(T).name() << endl;
+}
+
 int main()
 {
 	int a = 10;
@@ -211,6 +231,15 @@ int main()
 	TemplateClass<ClassOne> tc;
 	tc.funcOne();
 	// tc.funcTwo();
+
+	// 类模版对象做函数参数
+	// 1. 指定传入类型（常用）
+	TemplatePerson<string, int>p("Green", 35);
+	printTemplatePersonOne(p);
+	// 2. 参数模版化
+	printTemplatePersonTwo(p);
+	// 3. 类模版化
+	pringTemplatePersonThree(p);
 
 	system("pause");
 	return 0;
