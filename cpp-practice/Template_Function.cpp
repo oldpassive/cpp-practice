@@ -143,6 +143,27 @@ public:
 	}
 };
 
+// 类模板与继承
+template<class T>
+class TemplateBase
+{
+	T m;
+};
+
+// 当子类继承的父类为类模板时，子类在声明时必须指出父类中T的类型
+// 如不指定，编译器将无法为子类分配内存
+class TemplateSonOne : public TemplateBase<int>
+{
+
+};
+
+// 子类需要灵活指定父类中的T类型时，可以将子类也变为类模板
+template<class T1, class T2>
+class TemplateSonTwo : public TemplateBase<T2>
+{
+	T1 obj;
+};
+
 int main()
 {
 	int a = 10;
@@ -202,15 +223,17 @@ int main()
 	// 1. 类模板没有自动类型推导的使用方式
 	TemplatePerson<string, int> tp("Jerry", 3);
 	tp.printInfo();
-
 	// 2. 类模板在参数列表中可以有默认参数
 	TemplatePerson<string> tp2("Miller", 29);
 	tp2.printInfo();
-
 	// 类模板中成员函数在调用时才创建
 	TemplateClass<ClassOne> tc;
 	tc.funcOne();
 	// tc.funcTwo();
+
+
+	TemplateSonOne s1;
+	TemplateSonTwo<int, char> s2;
 
 	system("pause");
 	return 0;
