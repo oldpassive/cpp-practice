@@ -100,9 +100,28 @@ public:
 		cout << "Name: " << this->name << " Age: " << this->age << endl;
 	}
 
+	TemplatePerson();
+
+	void printAge();
+
 	NameType name;
 	AgeType age;
 };
+
+// 类模板构造函数类外实现
+template<class T1, class T2>
+TemplatePerson<T1, T2>::TemplatePerson()
+{
+	this->name = "Sam";
+	this->age = 1;
+}
+
+// 类模板成员函数类外实现
+template<class T1, class T2>
+void TemplatePerson<T1, T2>::printAge()
+{
+	cout << this->age << endl;
+}
 
 class ClassOne
 {
@@ -263,6 +282,9 @@ int main()
 
 	TemplateSonOne s1;
 	TemplateSonTwo<int, char> s2;
+
+	TemplatePerson<string, int> tp1;
+	tp1.printAge();
 
 	system("pause");
 	return 0;
