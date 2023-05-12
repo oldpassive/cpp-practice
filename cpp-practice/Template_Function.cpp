@@ -1,6 +1,7 @@
 #include<iostream>
 using namespace std;
 #include<string>
+#include"Template_Header_Class.hpp"
 
 template <typename T>
 void templateSwap(T& a, T& b)
@@ -285,6 +286,9 @@ int main()
 
 	TemplatePerson<string, int> tp1;
 	tp1.printAge();
+
+	TemplateHeaderClass<string, int> thc("Davis", 30);
+	thc.printInfo();
 
 	system("pause");
 	return 0;

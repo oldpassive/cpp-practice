@@ -153,6 +153,7 @@
   <ItemGroup>
     <ClInclude Include="Encap_Circle.h" />
     <ClInclude Include="Encap_Point.h" />
+    <ClInclude Include="Template_Header_Class.hpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

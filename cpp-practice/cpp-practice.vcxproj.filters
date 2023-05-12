@@ -86,5 +86,8 @@
     <ClInclude Include="Encap_Circle.h">
       <Filter>Header Files</Filter>
     </ClInclude>
+    <ClInclude Include="Template_Header_Class.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>
