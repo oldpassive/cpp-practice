@@ -85,10 +85,30 @@ template<> bool templateCompare(Person& p1, Person& p2)
 	}
 }
 
+template<class NameType, class AgeType = int>
+class TemplatePerson;
+
+template<class T1, class T2>
+void printTemplatePersonFriendTwo(TemplatePerson<T1, T2> p)
+{
+	cout << "Implementation outside the class -" << " Name: " << p.name << " Age: " << p.age << endl;
+}
+
 // 类模板
 template<class NameType, class AgeType = int>
 class TemplatePerson
 {
+	// 全局函数类内实现
+	friend void printTemplatePersonFriendOne(TemplatePerson<NameType, AgeType> p)
+	{
+		cout << "Name: " << p.name << " Age: " << p.age << endl;
+	}
+
+	// 全局函数类外实现
+	// 需要添加空模板参数列表
+	// 需要让编译器知道类外实现
+	friend void printTemplatePersonFriendTwo<>(TemplatePerson<NameType, AgeType> p);
+
 public:
 	TemplatePerson(NameType name, AgeType age)
 	{
@@ -289,6 +309,9 @@ int main()
 
 	TemplateHeaderClass<string, int> thc("Davis", 30);
 	thc.printInfo();
+
+	printTemplatePersonFriendOne(tp);
+	printTemplatePersonFriendTwo(tp);
 
 	system("pause");
 	return 0;
