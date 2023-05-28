@@ -15,78 +15,81 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="Pointer.cpp">
+    <ClCompile Include="pointer.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="Struct.cpp">
+    <ClCompile Include="struct.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="Global.cpp">
+    <ClCompile Include="global.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="Stack.cpp">
+    <ClCompile Include="stack.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="Heap.cpp">
+    <ClCompile Include="heap.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="Quote.cpp">
+    <ClCompile Include="quote.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="Function.cpp">
+    <ClCompile Include="function.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="Encapsulation.cpp">
+    <ClCompile Include="encapsulation.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="Encap_Point.cpp">
+    <ClCompile Include="encap_point.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="Encap_Circle.cpp">
+    <ClCompile Include="encap_circle.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="Constructor.cpp">
+    <ClCompile Include="constructor.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="Copy.cpp">
+    <ClCompile Include="copy.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="Initializer_List.cpp">
+    <ClCompile Include="initializer_list.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="Object.cpp">
+    <ClCompile Include="object.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="Static_Member.cpp">
+    <ClCompile Include="static_member.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="Friend.cpp">
+    <ClCompile Include="friend.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="Overload_Operator.cpp">
+    <ClCompile Include="overload_operator.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="Inheritance.cpp">
+    <ClCompile Include="inheritance.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="Polymorphism.cpp">
+    <ClCompile Include="polymorphism.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="File_Operation.cpp">
+    <ClCompile Include="file_operation.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="Template_Function.cpp">
+    <ClCompile Include="template_function.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="stl_vector.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="Encap_Point.h">
+    <ClInclude Include="encap_point.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="Encap_Circle.h">
+    <ClInclude Include="encap_circle.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="Template_Header_Class.hpp">
+    <ClInclude Include="template_header_class.hpp">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>

@@ -1,7 +1,7 @@
 #include<iostream>
 using namespace std;
 #include<string>
-#include"Template_Header_Class.hpp"
+#include"template_header_class.hpp"
 
 template <typename T>
 void templateSwap(T& a, T& b)
@@ -224,6 +224,7 @@ class TemplateSonTwo : public TemplateBase<T2>
 	T1 obj;
 };
 
+/*
 int main()
 {
 	int a = 10;
@@ -316,3 +317,4 @@ int main()
 	system("pause");
 	return 0;
 }
+*/

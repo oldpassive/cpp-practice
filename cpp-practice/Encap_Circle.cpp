@@ -1,4 +1,4 @@
-#include "Encap_Circle.h"
+#include "encap_circle.h"
 
 void Circle::setR(int r) {
 	c_r = r;

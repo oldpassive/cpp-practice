@@ -1,4 +1,4 @@
-#include "Encap_Point.h"
+#include "encap_point.h"
 
 void Point::setX(int x) {
 	p_x = x;
