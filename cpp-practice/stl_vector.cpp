@@ -2,6 +2,19 @@
 using namespace std;
 #include<vector>
 #include<algorithm>
+#include<string>
+
+class VectorElement {
+
+public:
+	VectorElement(string s, int i) {
+		this->s = s;
+		this->i = i;
+	}
+
+	string s;
+	int i;
+};
 
 void vectorPrint(int val)
 {
@@ -37,9 +50,46 @@ void vectorTestOne()
 	for_each(v.begin(), v.end(), vectorPrint);
 }
 
+void vectorTestTwo()
+{
+	vector<VectorElement> ev;
+
+	VectorElement e1("a", 1);
+	VectorElement e2("b", 2);
+	VectorElement e3("c", 3);
+	VectorElement e4("d", 4);
+	VectorElement e5("e", 5);
+
+	ev.push_back(e1);
+	ev.push_back(e2);
+	ev.push_back(e3);
+	ev.push_back(e4);
+	ev.push_back(e5);
+
+	for (vector<VectorElement>::iterator it = ev.begin(); it != ev.end(); it++)
+	{
+		cout << "s: " << (*it).s << " i: " << (*it).i << endl;
+		cout << "s: " << it->s << " i: " << it->i << endl;
+	}
+
+	vector<VectorElement*> va;
+
+	va.push_back(&e1);
+	va.push_back(&e2);
+	va.push_back(&e3);
+	va.push_back(&e4);
+	va.push_back(&e5);
+
+	for (vector<VectorElement*>::iterator it = va.begin(); it != va.end(); it++)
+	{
+		cout << "s: " << (*it)->s << " i: " << (*it)->i << endl;
+	}
+}
+
 int main() {
 
 	vectorTestOne();
+	vectorTestTwo();
 
 	system("pause");
 	return 0;
