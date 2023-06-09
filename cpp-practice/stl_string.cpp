@@ -49,10 +49,39 @@ void stringAssignTest()
 	cout << "s7 = " << s7 << endl;
 }
 
+void stringAppendTest()
+{
+	string s = "All work and ";
+	s += "no play ";
+	s.append("makes ");
+	s.append("Jack Torrance", 5);
+	s.append("a dull boy...", 0, 11);
+	cout << s << endl;
+}
+
+void stringFindTest()
+{
+	string s = "abcdefgde";
+	cout << s.find("de") << endl;
+	cout << s.find("cg") << endl;
+	cout << s.rfind("de") << endl;
+}
+
+void stringReplaceTest()
+{
+	string s = "abcdefg";
+	// 从位置1把3个字符替换为"1111"
+	s.replace(1, 3, "1111");
+	cout << s << endl;
+}
+
 int main() {
 
 	stringConstructTest();
 	stringAssignTest();
+	stringAppendTest();
+	stringFindTest();
+	stringReplaceTest();
 
 	system("pause");
 	return 0;
