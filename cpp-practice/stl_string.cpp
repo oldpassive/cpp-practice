@@ -75,6 +75,25 @@ void stringReplaceTest()
 	cout << s << endl;
 }
 
+void stringCharTest()
+{
+	string s = "Hello World";
+	for (int i = 0; i < s.size(); i++)
+	{
+		if (i % 2 == 0) cout << s[i] << " ";
+		else cout << s.at(i) << " ";
+	}
+	cout << endl;
+	s[6] = 'w';
+	s[0] = 'h';
+	cout << s << endl;
+
+	s.insert(0, " ");
+	cout << s << endl;
+	s.erase(0, 1);
+	cout << s << endl;
+}
+
 int main() {
 
 	stringConstructTest();
@@ -82,6 +101,7 @@ int main() {
 	stringAppendTest();
 	stringFindTest();
 	stringReplaceTest();
+	stringCharTest();
 
 	system("pause");
 	return 0;
