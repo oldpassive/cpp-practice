@@ -94,6 +94,12 @@ void stringCharTest()
 	cout << s << endl;
 }
 
+void substringTest()
+{
+	string s = "abcdef";
+	cout << s.substr(1, 3) << endl;
+}
+
 int main() {
 
 	stringConstructTest();
@@ -102,6 +108,7 @@ int main() {
 	stringFindTest();
 	stringReplaceTest();
 	stringCharTest();
+	substringTest();
 
 	system("pause");
 	return 0;
