@@ -100,6 +100,7 @@ void substringTest()
 	cout << s.substr(1, 3) << endl;
 }
 
+/*
 int main() {
 
 	stringConstructTest();
@@ -113,4 +114,5 @@ int main() {
 	system("pause");
 	return 0;
 }
+*/
 
