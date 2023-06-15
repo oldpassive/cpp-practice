@@ -167,6 +167,25 @@ void vectorAssignmentTest()
 	printVector(v4);
 }
 
+void vectorSizeTest()
+{
+	vector<int> v1;
+	for (int i = 0; i < 10; i++)
+	{
+		v1.push_back(i);
+	}
+	printVector(v1);
+	cout << "v1 is empty: " << v1.empty() << endl;
+	cout << "v1 capacity: " << v1.capacity() << endl;
+	cout << "v1 size: " << v1.size() << endl;
+	// Ä¬ÈÏÓÃ0Ìî³ä
+	v1.resize(15, 100);
+	printVector(v1);
+
+	v1.resize(5);
+	printVector(v1);
+}
+
 
 int main() {
 
@@ -175,6 +194,7 @@ int main() {
 	vectorTestThree();
 	vectorConstructorTest();
 	vectorAssignmentTest();
+	vectorSizeTest();
 
 	system("pause");
 	return 0;
