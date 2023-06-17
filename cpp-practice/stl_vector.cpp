@@ -186,6 +186,55 @@ void vectorSizeTest()
 	printVector(v1);
 }
 
+void vectorInsertDeleteTest()
+{
+	vector<int>v1;
+	// Î²²å·¨
+	v1.push_back(10);
+	v1.push_back(20);
+	v1.push_back(30);
+	v1.push_back(40);
+	v1.push_back(50);
+	printVector(v1);
+	// Î²É¾·¨
+	v1.pop_back();
+	printVector(v1);
+	// ²åÈë
+	v1.insert(v1.begin(), 100);
+	printVector(v1);
+	v1.insert(v1.begin(), 2, 1000);
+	printVector(v1);
+	// É¾³ý
+	v1.erase(v1.begin());
+	printVector(v1);
+	// Çå¿Õ
+	// v1.erase(v1.begin(), v1.end());
+	v1.clear();
+	printVector(v1);
+}
+
+void vectorGetTest()
+{
+	cout << "Vector Get Test" << endl;
+	vector<int> v;
+	for (int i = 0; i < 10; i++)
+	{
+		v.push_back(i);
+	}
+	for (int i = 0; i < v.size(); i++)
+	{
+		cout << v[i] << " ";
+	}
+	cout << endl;
+	for (int i = 0; i < v.size(); i++)
+	{
+		cout << v.at(i) << " ";
+	}
+	cout << endl;
+	cout << "v1's first element: " << v.front() << endl;
+	cout << "v1's last element: " << v.back() << endl;
+}
+
 
 int main() {
 
@@ -195,6 +244,8 @@ int main() {
 	vectorConstructorTest();
 	vectorAssignmentTest();
 	vectorSizeTest();
+	vectorInsertDeleteTest();
+	vectorGetTest();
 
 	system("pause");
 	return 0;
