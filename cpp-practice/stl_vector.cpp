@@ -235,6 +235,50 @@ void vectorGetTest()
 	cout << "v1's last element: " << v.back() << endl;
 }
 
+void vectorSwapTest()
+{
+	vector<int> v1;
+	for (int i = 0; i < 10; i++)
+	{
+		v1.push_back(i);
+	}
+	vector<int> v2;
+	for (int i = 10; i > 0; i--)
+	{
+		v2.push_back(i);
+	}
+	v1.swap(v2);
+	printVector(v1);
+	printVector(v2);
+	cout << "v1's capacity: " << v1.capacity() << endl;
+	cout << "v1's size: " << v1.size() << endl;
+	v1.resize(3);
+	cout << "v1's capacity after resize: " << v1.capacity() << endl;
+	cout << "v1's size after resize: " << v1.size() << endl;
+	// 使用swap收缩空间
+	vector<int>(v1).swap(v1);
+	cout << "v1's capacity after swap: " << v1.capacity() << endl;
+	cout << "v1's size after swap: " << v1.size() << endl;
+}
+
+void vectorReserveTest()
+{
+	vector<int> v;
+	// 统计开辟内存的次数
+	int num = 0;
+	int* p = NULL;
+	v.reserve(100000);
+	for (int i = 0; i < 100000; i++)
+	{
+		v.push_back(i);
+		if (p != &v[0])
+		{
+			p = &v[0];
+			num++;
+		}
+	}
+	cout << "Memory assigned for " << num << " times." << endl;
+}
 
 int main() {
 
@@ -246,6 +290,8 @@ int main() {
 	vectorSizeTest();
 	vectorInsertDeleteTest();
 	vectorGetTest();
+	vectorSwapTest();
+	vectorReserveTest();
 
 	system("pause");
 	return 0;
