@@ -280,6 +280,7 @@ void vectorReserveTest()
 	cout << "Memory assigned for " << num << " times." << endl;
 }
 
+/*
 int main() {
 
 	vectorTestOne();
@@ -296,3 +297,4 @@ int main() {
 	system("pause");
 	return 0;
 }
+*/
