@@ -53,10 +53,25 @@ void dequeAssignTest()
 	printDeque(d4);
 }
 
+void dequeSizeTest()
+{
+	deque<int> d1;
+	for (int i = 0; i < 10; i++)
+	{
+		d1.push_back(i);
+	}
+	printDeque(d1);
+	cout << d1.empty() << endl;
+	cout << d1.size() << endl;
+	d1.resize(15, 1);
+	printDeque(d1);
+}
+
 int main()
 {
 	dequeConstructTest();
 	dequeAssignTest();
+	dequeSizeTest();
 
 	system("pause");
 	return 0;
