@@ -67,11 +67,42 @@ void dequeSizeTest()
 	printDeque(d1);
 }
 
+void dequeInsertAndDeleteTest()
+{
+	deque<int> d1;
+	d1.push_back(10);
+	d1.push_back(20);
+	d1.push_front(100);
+	d1.push_front(200);
+	printDeque(d1);
+	d1.pop_back();
+	printDeque(d1);
+	d1.pop_front();
+	printDeque(d1);
+	d1.insert(d1.begin(), 1000);
+	d1.insert(d1.begin(), 2000);
+	printDeque(d1);
+	deque<int> d2;
+	d2.push_back(10);
+	d2.push_back(20);
+	d2.push_back(30);
+	d1.insert(d1.begin(), d2.begin(), d2.end());
+	printDeque(d1);
+	deque<int>::iterator it = d1.begin();
+	it++;
+	d1.erase(it);
+	printDeque(d1);
+	// d1.erase(d1.begin(), d2.end());
+	d1.clear();
+	printDeque(d1);
+}
+
 int main()
 {
 	dequeConstructTest();
 	dequeAssignTest();
 	dequeSizeTest();
+	dequeInsertAndDeleteTest();
 
 	system("pause");
 	return 0;
