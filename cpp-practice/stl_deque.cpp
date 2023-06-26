@@ -1,6 +1,7 @@
 #include<iostream>
 using namespace std;
 #include <deque>
+#include <algorithm>
 
 void printDeque(const deque<int>& d)
 {
@@ -97,12 +98,41 @@ void dequeInsertAndDeleteTest()
 	printDeque(d1);
 }
 
+void dequeGetAndSortTest()
+{
+	deque<int> d;
+	d.push_back(1);
+	d.push_back(2);
+	d.push_back(3);
+	d.push_front(4);
+	d.push_front(5);
+	d.push_front(6);
+	for (int i = 0; i < d.size(); i++)
+	{
+		if (i % 2 == 0)
+		{
+			cout << d.at(i) << " ";
+		}
+		else
+		{
+			cout << d[i] << " ";
+		}
+	}
+	cout << endl;
+	cout << "First element: " << d.front() << endl;
+	cout << "Last element: " << d.back() << endl;
+	sort(d.begin(), d.end());
+	cout << "deque after sorting: " << endl;
+	printDeque(d);
+}
+
 int main()
 {
 	dequeConstructTest();
 	dequeAssignTest();
 	dequeSizeTest();
 	dequeInsertAndDeleteTest();
+	dequeGetAndSortTest();
 
 	system("pause");
 	return 0;
