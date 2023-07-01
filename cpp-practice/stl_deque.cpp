@@ -126,6 +126,7 @@ void dequeGetAndSortTest()
 	printDeque(d);
 }
 
+/*
 int main()
 {
 	dequeConstructTest();
@@ -137,3 +138,4 @@ int main()
 	system("pause");
 	return 0;
 }
+*/
