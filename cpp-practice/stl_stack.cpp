@@ -17,6 +17,7 @@ void stackOperationTest()
 	cout << "Stack size: " << s.size() << endl;
 }
 
+/*
 int main()
 {
 	stackOperationTest();
@@ -24,3 +25,4 @@ int main()
 	system("pause");
 	return 0;
 }
+*/

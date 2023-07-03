@@ -148,6 +148,7 @@
     <ClCompile Include="stack.cpp" />
     <ClCompile Include="static_member.cpp" />
     <ClCompile Include="stl_deque.cpp" />
+    <ClCompile Include="stl_queue.cpp" />
     <ClCompile Include="stl_stack.cpp" />
     <ClCompile Include="stl_string.cpp" />
     <ClCompile Include="stl_vector.cpp" />
