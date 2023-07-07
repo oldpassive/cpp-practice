@@ -16,6 +16,7 @@ public:
 	int age;
 };
 
+/*
 int main()
 {
 	queue<Person> q;
@@ -44,3 +45,4 @@ int main()
 	system("pause");
 	return 0;
 }
+*/
