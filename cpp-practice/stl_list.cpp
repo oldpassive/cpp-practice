@@ -51,10 +51,28 @@ void listAssignAndSwapTest()
 	printList(l4);
 }
 
+void listSizeTest()
+{
+
+	list<int> l1;
+	l1.push_back(10);
+	l1.push_back(20);
+	l1.push_back(30);
+	l1.push_back(40);
+	printList(l1);
+	cout << "List is empty? " << l1.empty() << endl;
+	cout << "List size: " << l1.size() << endl;
+	l1.resize(10, 1000);
+	printList(l1);
+	l1.resize(2);
+	printList(l1);
+}
+
 int main()
 {
 	listConstructorTest();
 	listAssignAndSwapTest();
+	listSizeTest();
 
 	system("pause");
 	return 0;
