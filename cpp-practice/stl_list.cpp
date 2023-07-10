@@ -68,11 +68,39 @@ void listSizeTest()
 	printList(l1);
 }
 
+void listInsertAndDeleteTest()
+{
+	list<int> l1;
+	l1.push_back(10);
+	l1.push_back(20);
+	l1.push_back(30);
+	l1.push_back(40);
+	l1.push_front(100);
+	l1.push_front(200);
+	l1.push_front(300);
+	printList(l1);
+	l1.pop_back();
+	printList(l1);
+	l1.pop_front();
+	printList(l1);
+	list<int>::iterator it = l1.begin();
+	l1.insert(++it, 1000);
+	printList(l1);
+	l1.erase(it);
+	printList(l1);
+	// 删除容器中所有与入参匹配的元素
+	l1.remove(10);
+	printList(l1);
+	l1.clear();
+	printList(l1);
+}
+
 int main()
 {
 	listConstructorTest();
 	listAssignAndSwapTest();
 	listSizeTest();
+	listInsertAndDeleteTest();
 
 	system("pause");
 	return 0;
