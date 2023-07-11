@@ -95,12 +95,24 @@ void listInsertAndDeleteTest()
 	printList(l1);
 }
 
+void listGetTest()
+{
+	list<int> l1;
+	l1.push_back(10);
+	l1.push_back(20);
+	l1.push_back(30);
+	l1.push_back(40);
+	cout << l1.front() << endl;
+	cout << l1.back() << endl;
+}
+
 int main()
 {
 	listConstructorTest();
 	listAssignAndSwapTest();
 	listSizeTest();
 	listInsertAndDeleteTest();
+	listGetTest();
 
 	system("pause");
 	return 0;
