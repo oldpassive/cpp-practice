@@ -134,6 +134,7 @@ void listReverseAndSortTest()
 	printList(l1);
 }
 
+/*
 int main()
 {
 	listConstructorTest();
@@ -146,3 +147,4 @@ int main()
 	system("pause");
 	return 0;
 }
+*/
