@@ -49,10 +49,28 @@ void setSizeAndSwapTest()
 	printSet(s1);
 }
 
+void setInsertAndEraseTest()
+{
+	set<int> s1;
+	s1.insert(10);
+	s1.insert(30);
+	s1.insert(40);
+	s1.insert(20);
+	printSet(s1);
+	s1.erase(s1.begin());
+	printSet(s1);
+	s1.erase(30);
+	printSet(s1);
+	s1.erase(s1.begin(), s1.end());
+	s1.clear();
+	cout << "Is s1 empty? " << s1.empty() << endl;
+}
+
 int main()
 {
 	setInsertTest();
 	setSizeAndSwapTest();
+	setInsertAndEraseTest();
 
 	system("pause");
 	return 0;
