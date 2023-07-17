@@ -66,11 +66,26 @@ void setInsertAndEraseTest()
 	cout << "Is s1 empty? " << s1.empty() << endl;
 }
 
+void setFindTest()
+{
+	set<int> s1;
+	s1.insert(10);
+	s1.insert(30);
+	s1.insert(40);
+	s1.insert(20);
+	set<int>::iterator pos = s1.find(30);
+	if (pos != s1.end()) cout << "Found" << endl;
+	else cout << "Not found" << endl;
+	cout << "30 counts: " << s1.count(30) << endl;
+	cout << "300 counts: " << s1.count(300) << endl;
+}
+
 int main()
 {
 	setInsertTest();
 	setSizeAndSwapTest();
 	setInsertAndEraseTest();
+	setFindTest();
 
 	system("pause");
 	return 0;
