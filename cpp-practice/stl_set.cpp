@@ -98,6 +98,16 @@ void multiSetTest()
 	cout << endl;
 }
 
+void pairTest()
+{
+	pair<string, int> p1("Tom", 20);
+	cout << p1.first << " " << p1.second << endl;
+
+
+	pair<string, int> p2("Jerry", 10);
+	cout << p2.first << " " << p2.second << endl;
+}
+
 int main()
 {
 	setInsertTest();
@@ -105,6 +115,7 @@ int main()
 	setInsertAndEraseTest();
 	setFindTest();
 	multiSetTest();
+	pairTest();
 
 	system("pause");
 	return 0;
