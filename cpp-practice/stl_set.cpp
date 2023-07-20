@@ -108,6 +108,31 @@ void pairTest()
 	cout << p2.first << " " << p2.second << endl;
 }
 
+class DescIntCompare
+{
+public:
+	bool operator()(int v1, int v2) const
+	{
+		return v1 > v2;
+	}
+};
+
+void setSortTest()
+{
+	set<int, DescIntCompare> s1;
+	s1.insert(10);
+	s1.insert(20);
+	s1.insert(40);
+	s1.insert(30);
+	s1.insert(50);
+	for (set<int, DescIntCompare>::iterator it = s1.begin(); it != s1.end(); it++)
+	{
+		cout << *it << " ";
+	}
+	cout << endl;
+}
+
+/*
 int main()
 {
 	setInsertTest();
@@ -116,7 +141,9 @@ int main()
 	setFindTest();
 	multiSetTest();
 	pairTest();
+	setSortTest();
 
 	system("pause");
 	return 0;
 }
+*/
