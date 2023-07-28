@@ -49,10 +49,29 @@ void mapSizeAndSwapTest()
 	printMap(m2);
 }
 
+void mapInsertAndEraseTest()
+{
+	map<int, int> m;
+	m.insert(pair<int, int>(1, 10));
+	m.insert(make_pair(2, 20));
+	m.insert(map<int, int>::value_type(3, 30));
+	m[4] = 40;
+	cout << m[5] << endl;
+	printMap(m);
+	m.erase(m.begin());
+	printMap(m);
+	m.erase(3);
+	printMap(m);
+	// m.erase(m.begin(), m.end());
+	m.clear();
+	printMap(m);
+}
+
 int main()
 {
 	mapConstructTest();
 	mapSizeAndSwapTest();
+	mapInsertAndEraseTest();
 
 	system("pause");
 	return 0;
