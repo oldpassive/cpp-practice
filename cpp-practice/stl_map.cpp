@@ -103,6 +103,7 @@ void mapSortTest()
 	}
 }
 
+/*
 int main()
 {
 	mapConstructTest();
@@ -114,3 +115,4 @@ int main()
 	system("pause");
 	return 0;
 }
+*/
