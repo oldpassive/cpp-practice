@@ -1,6 +1,8 @@
 #include <iostream>
 using namespace std;
 #include <string>
+#include <vector>
+#include <algorithm>
 
 /*
 	函数对象（仿函数）
@@ -63,11 +65,33 @@ void doCustomPrintTest()
 	doCustomPrint(customPrint, "Hello C++");
 }
 
+class GreaterFive
+{
+public:
+	bool operator()(int val)
+	{
+		return val > 5;
+	}
+};
+
+void oneElementPredicateTest()
+{
+	vector<int> v;
+	for (int i = 0; i < 10; i++)
+	{
+		v.push_back(i);
+	}
+	vector<int>::iterator it = find_if(v.begin(), v.end(), GreaterFive());
+	if (it == v.end()) cout << "Not found" << endl;
+	else cout << "Found: " << *it << endl;
+}
+
 int main()
 {
 	customAddTest();
 	customPrintTest();
 	doCustomPrintTest();
+	oneElementPredicateTest();
 
 	system("pause");
 	return 0;
