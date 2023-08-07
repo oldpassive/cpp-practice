@@ -86,12 +86,45 @@ void oneElementPredicateTest()
 	else cout << "Found: " << *it << endl;
 }
 
+class ReverseCompareInt
+{
+public:
+	bool operator()(int v1, int v2)
+	{
+		return v1 > v2;
+	}
+};
+
+void printIntVector(vector<int>& v)
+{
+	for (vector<int>::iterator it = v.begin(); it != v.end(); it++)
+	{
+		cout << *it << " ";
+	}
+	cout << endl;
+}
+
+void twoElementPredicateTest()
+{
+	vector<int> v;
+	v.push_back(10);
+	v.push_back(40);
+	v.push_back(20);
+	v.push_back(30);
+	v.push_back(50);
+	sort(v.begin(), v.end());
+	printIntVector(v);
+	sort(v.begin(), v.end(), ReverseCompareInt());
+	printIntVector(v);
+}
+
 int main()
 {
 	customAddTest();
 	customPrintTest();
 	doCustomPrintTest();
 	oneElementPredicateTest();
+	twoElementPredicateTest();
 
 	system("pause");
 	return 0;
