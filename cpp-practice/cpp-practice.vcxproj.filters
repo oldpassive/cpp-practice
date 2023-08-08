@@ -102,6 +102,12 @@
     <ClCompile Include="stl_map.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="function_object.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="functional.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="encap_point.h">

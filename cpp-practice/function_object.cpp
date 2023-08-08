@@ -118,6 +118,7 @@ void twoElementPredicateTest()
 	printIntVector(v);
 }
 
+/*
 int main()
 {
 	customAddTest();
@@ -129,3 +130,4 @@ int main()
 	system("pause");
 	return 0;
 }
+*/

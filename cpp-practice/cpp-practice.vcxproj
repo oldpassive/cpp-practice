@@ -136,6 +136,7 @@
     <ClCompile Include="file_operation.cpp" />
     <ClCompile Include="friend.cpp" />
     <ClCompile Include="function.cpp" />
+    <ClCompile Include="functional.cpp" />
     <ClCompile Include="function_object.cpp" />
     <ClCompile Include="heap.cpp" />
     <ClCompile Include="inheritance.cpp" />
