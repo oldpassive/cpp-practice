@@ -65,6 +65,7 @@ void logicalNotTest()
 	cout << endl;
 }
 
+/*
 int main() {
 
 	negateTest();
@@ -75,3 +76,4 @@ int main() {
 	system("pause");
 	return 0;
 }
+*/

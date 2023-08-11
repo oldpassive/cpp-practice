@@ -149,6 +149,7 @@
     <ClCompile Include="quote.cpp" />
     <ClCompile Include="stack.cpp" />
     <ClCompile Include="static_member.cpp" />
+    <ClCompile Include="stl_algorithm.cpp" />
     <ClCompile Include="stl_deque.cpp" />
     <ClCompile Include="stl_list.cpp" />
     <ClCompile Include="stl_map.cpp" />
