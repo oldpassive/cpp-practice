@@ -2,6 +2,7 @@
 using namespace std;
 #include<vector>
 #include<algorithm>
+#include<string>
 
 void printInt(int val)
 {
@@ -25,12 +26,88 @@ void forEachTest()
 		v.push_back(i);
 	}
 	for_each(v.begin(), v.end(), printInt);
+	cout << endl;
 	for_each(v.begin(), v.end(), PrintInt());
+	cout << endl;
+}
+
+class TransformFunction
+{
+public:
+	int operator()(int v)
+	{
+		return v + 100;
+	}
+};
+
+void transformTest()
+{
+	vector<int> v;
+	for (int i = 0; i < 10; i++)
+	{
+		v.push_back(i);
+	}
+	vector<int> t;
+	// 目标容器需要提前开辟空间
+	t.resize(v.size());
+	transform(v.begin(), v.end(), t.begin(), TransformFunction());
+	for_each(t.begin(), t.end(), PrintInt());
+	cout << endl;
+}
+
+class Person
+{
+public:
+	Person(string name, int age)
+	{
+		this->name = name;
+		this->age = age;
+	}
+
+	string name;
+	int age;
+
+	// 重载等号
+	bool operator==(const Person& p)
+	{
+		if (this->name == p.name && this->age == p.age)
+		{
+			return true;
+		}
+		else {
+			return false;
+		}
+	}
+};
+
+void findTest()
+{
+	vector<int> v;
+	for (int i = 0; i < 10; i++)
+	{
+		v.push_back(i);
+	}
+	vector<int>::iterator it = find(v.begin(), v.end(), 5);
+	cout << "Found 5 = " << (it != v.end()) << endl;
+	vector<Person> vp;
+	Person p1("A", 30);
+	Person p2("B", 31);
+	Person p3("C", 32);
+	Person p4("D", 33);
+	vp.push_back(p1);
+	vp.push_back(p2);
+	vp.push_back(p3);
+	vp.push_back(p4);
+	Person p5("B", 31);
+	vector<Person>::iterator itp = find(vp.begin(), vp.end(), p5);
+	cout << "Found p2 = " << (itp != vp.end()) << endl;
 }
 
 int main() {
 
 	forEachTest();
+	transformTest();
+	findTest();
 
 	system("pause");
 	return 0;
