@@ -103,11 +103,55 @@ void findTest()
 	cout << "Found p2 = " << (itp != vp.end()) << endl;
 }
 
+class GreaterThanFive
+{
+public:
+	bool operator()(int val)
+	{
+		return val > 5;
+	}
+};
+
+class AgeGreaterThanTwenty
+{
+public:
+	bool operator()(Person& p)
+	{
+		return p.age > 20;
+	}
+};
+
+void findIfTest()
+{
+	vector<int> v;
+	for (int i = 0; i < 10; i++)
+	{
+		v.push_back(i);
+	}
+	vector<int>::iterator it = find_if(v.begin(), v.end(),
+		GreaterThanFive());
+	cout << "Found integer greater than 5 = " << (it != v.end()) << endl;
+	vector<Person> vp;
+	Person p1("A", 30);
+	Person p2("B", 31);
+	Person p3("C", 32);
+	Person p4("D", 33);
+	vp.push_back(p1);
+	vp.push_back(p2);
+	vp.push_back(p3);
+	vp.push_back(p4);
+	vector<Person>::iterator itp = find_if(vp.begin(), vp.end(),
+		AgeGreaterThanTwenty());
+	cout << "Found person with age greater than 20 = "
+		<< (itp != vp.end()) << ", Age: " << itp->age << endl;
+}
+
 int main() {
 
 	forEachTest();
 	transformTest();
 	findTest();
+	findIfTest();
 
 	system("pause");
 	return 0;
