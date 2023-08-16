@@ -162,6 +162,17 @@ void adjacentFindTest()
 	cout << "Found adjacent duplicates = " << (pos != v.end()) << endl;
 }
 
+void binarySearchTest()
+{
+	vector<int> v;
+	for (int i = 0; i < 10; i++)
+	{
+		v.push_back(i);
+	}
+	// ÈÝÆ÷ÐèÒªÓÐÐò
+	cout << "Found 9 = " << binary_search(v.begin(), v.end(), 9) << endl;
+}
+
 int main() {
 
 	forEachTest();
@@ -169,6 +180,7 @@ int main() {
 	findTest();
 	findIfTest();
 	adjacentFindTest();
+	binarySearchTest();
 
 	system("pause");
 	return 0;
