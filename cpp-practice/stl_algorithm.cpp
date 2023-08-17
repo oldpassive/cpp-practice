@@ -173,6 +173,17 @@ void binarySearchTest()
 	cout << "Found 9 = " << binary_search(v.begin(), v.end(), 9) << endl;
 }
 
+void countTest()
+{
+	vector<int> v;
+	v.push_back(10);
+	v.push_back(20);
+	v.push_back(30);
+	v.push_back(40);
+	v.push_back(40);
+	cout << "Count of 40 = " << count(v.begin(), v.end(), 40) << endl;
+}
+
 int main() {
 
 	forEachTest();
@@ -181,6 +192,7 @@ int main() {
 	findIfTest();
 	adjacentFindTest();
 	binarySearchTest();
+	countTest();
 
 	system("pause");
 	return 0;
