@@ -184,6 +184,29 @@ void countTest()
 	cout << "Count of 40 = " << count(v.begin(), v.end(), 40) << endl;
 }
 
+void countIfTest()
+{
+	vector<int> v;
+	v.push_back(1);
+	v.push_back(2);
+	v.push_back(30);
+	v.push_back(4);
+	v.push_back(40);
+	cout << "Count greater than 5 = " <<
+		count_if(v.begin(), v.end(), GreaterThanFive()) << endl;
+	vector<Person> vp;
+	Person p1("A", 30);
+	Person p2("B", 31);
+	Person p3("C", 32);
+	Person p4("D", 33);
+	vp.push_back(p1);
+	vp.push_back(p2);
+	vp.push_back(p3);
+	vp.push_back(p4);
+	cout << "Count people age greater than 20 = " <<
+		count_if(vp.begin(), vp.end(), AgeGreaterThanTwenty()) << endl;
+}
+
 int main() {
 
 	forEachTest();
@@ -193,6 +216,7 @@ int main() {
 	adjacentFindTest();
 	binarySearchTest();
 	countTest();
+	countIfTest();
 
 	system("pause");
 	return 0;
