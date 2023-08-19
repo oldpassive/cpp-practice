@@ -207,6 +207,22 @@ void countIfTest()
 		count_if(vp.begin(), vp.end(), AgeGreaterThanTwenty()) << endl;
 }
 
+void sortTest()
+{
+	vector<int> v;
+	v.push_back(1);
+	v.push_back(2);
+	v.push_back(30);
+	v.push_back(4);
+	v.push_back(40);
+	sort(v.begin(), v.end());
+	for_each(v.begin(), v.end(), PrintInt());
+	cout << endl;
+	sort(v.begin(), v.end(), greater<int>());
+	for_each(v.begin(), v.end(), PrintInt());
+	cout << endl;
+}
+
 int main() {
 
 	forEachTest();
@@ -217,6 +233,7 @@ int main() {
 	binarySearchTest();
 	countTest();
 	countIfTest();
+	sortTest();
 
 	system("pause");
 	return 0;
