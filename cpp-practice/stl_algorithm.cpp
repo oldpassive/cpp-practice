@@ -3,6 +3,7 @@ using namespace std;
 #include<vector>
 #include<algorithm>
 #include<string>
+#include<ctime>
 
 void printInt(int val)
 {
@@ -223,6 +224,19 @@ void sortTest()
 	cout << endl;
 }
 
+void randomShuffleTest()
+{
+	srand((unsigned int)time(NULL));
+	vector<int> v;
+	for (int i = 0; i < 10; i++)
+	{
+		v.push_back(i);
+	}
+	random_shuffle(v.begin(), v.end());
+	for_each(v.begin(), v.end(), PrintInt());
+	cout << endl;
+}
+
 int main() {
 
 	forEachTest();
@@ -234,6 +248,7 @@ int main() {
 	countTest();
 	countIfTest();
 	sortTest();
+	randomShuffleTest();
 
 	system("pause");
 	return 0;
