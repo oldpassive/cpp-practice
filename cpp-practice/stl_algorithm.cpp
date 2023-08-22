@@ -253,6 +253,20 @@ void mergeTest()
 	cout << endl;
 }
 
+void reverseTest()
+{
+	vector<int> v;
+	v.push_back(10);
+	v.push_back(20);
+	v.push_back(30);
+	v.push_back(40);
+	for_each(v.begin(), v.end(), PrintInt());
+	cout << endl;
+	reverse(v.begin(), v.end());
+	for_each(v.begin(), v.end(), PrintInt());
+	cout << endl;
+}
+
 int main() {
 
 	forEachTest();
@@ -266,6 +280,7 @@ int main() {
 	sortTest();
 	randomShuffleTest();
 	mergeTest();
+	reverseTest();
 
 	system("pause");
 	return 0;
