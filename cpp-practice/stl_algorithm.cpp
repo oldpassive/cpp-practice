@@ -281,7 +281,33 @@ void copyTest() {
 }
 
 void replaceTest() {
+	vector<int> v;
+	v.push_back(10);
+	v.push_back(20);
+	v.push_back(30);
+	v.push_back(40);
+	v.push_back(10);
+	for_each(v.begin(), v.end(), PrintInt());
+	cout << endl;
+	replace(v.begin(), v.end(), 10, 100);
+	for_each(v.begin(), v.end(), PrintInt());
+	cout << endl;
+}
 
+void replaceIfTest()
+{
+	vector<int> v;
+	v.push_back(1);
+	v.push_back(2);
+	v.push_back(3);
+	v.push_back(6);
+	v.push_back(4);
+	v.push_back(10);
+	for_each(v.begin(), v.end(), PrintInt());
+	cout << endl;
+	replace_if(v.begin(), v.end(), GreaterThanFive(), 60);
+	for_each(v.begin(), v.end(), PrintInt());
+	cout << endl;
 }
 
 int main() {
@@ -300,6 +326,7 @@ int main() {
 	reverseTest();
 	copyTest();
 	replaceTest();
+	replaceIfTest();
 
 	system("pause");
 	return 0;
