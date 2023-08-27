@@ -4,6 +4,7 @@ using namespace std;
 #include<algorithm>
 #include<string>
 #include<ctime>
+#include<numeric>
 
 void printInt(int val)
 {
@@ -330,6 +331,17 @@ void swapTest()
 	cout << endl;
 }
 
+void accumulateTest()
+{
+	vector<int> v;
+	for (int i = 0; i < 10; i++)
+	{
+		v.push_back(i);
+	}
+	int total = accumulate(v.begin(), v.end(), 1000);
+	cout << total << endl;
+}
+
 int main() {
 
 	forEachTest();
@@ -348,6 +360,7 @@ int main() {
 	replaceTest();
 	replaceIfTest();
 	swapTest();
+	accumulateTest();
 
 	system("pause");
 	return 0;
