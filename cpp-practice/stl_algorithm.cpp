@@ -342,6 +342,32 @@ void accumulateTest()
 	cout << total << endl;
 }
 
+void fillTest()
+{
+	vector<int> v;
+	v.resize(10);
+	fill(v.begin(), v.end(), 100);
+	for_each(v.begin(), v.end(), PrintInt());
+	cout << endl;
+}
+
+void setIntersectionTest()
+{
+	vector<int> v1;
+	vector<int> v2;
+	for (int i = 0; i < 10; i++)
+	{
+		v1.push_back(i);
+		v2.push_back(i + 5);
+	}
+	vector<int> t;
+	t.resize(min(v1.size(), v2.size()));
+	vector<int>::iterator itEnd = set_intersection(v1.begin(), v1.end(),
+		v2.begin(), v2.end(), t.begin());
+	for_each(t.begin(), itEnd, printInt);
+	cout << endl;
+}
+
 int main() {
 
 	forEachTest();
@@ -361,6 +387,8 @@ int main() {
 	replaceIfTest();
 	swapTest();
 	accumulateTest();
+	fillTest();
+	setIntersectionTest();
 
 	system("pause");
 	return 0;
