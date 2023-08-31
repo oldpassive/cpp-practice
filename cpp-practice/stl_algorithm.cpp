@@ -384,6 +384,25 @@ void setUnionTest()
 	cout << endl;
 }
 
+void setDifferenceTest()
+{
+	vector<int> v1;
+	vector<int> v2;
+	for (int i = 0; i < 10; i++)
+	{
+		v1.push_back(i);
+		v2.push_back(i + 5);
+	}
+	vector<int> t;
+	t.resize(max(v1.size(), v2.size()));
+	vector<int>::iterator v1_diff_it = set_difference(v1.begin(), v1.end(), v2.begin(), v2.end(), t.begin());
+	for_each(t.begin(), v1_diff_it, printInt);
+	cout << endl;
+	vector<int>::iterator v2_diff_it = set_difference(v2.begin(), v2.end(), v1.begin(), v1.end(), t.begin());
+	for_each(t.begin(), v2_diff_it, printInt);
+	cout << endl;
+}
+
 int main() {
 
 	forEachTest();
@@ -406,6 +425,7 @@ int main() {
 	fillTest();
 	setIntersectionTest();
 	setUnionTest();
+	setDifferenceTest();
 
 	system("pause");
 	return 0;
